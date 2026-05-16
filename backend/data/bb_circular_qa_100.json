@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the current single borrower exposure limit for funded and non-funded exposure combined?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the aggregate principal amount of funded and non-funded exposure to a single person/counterparty or a group shall not exceed 25% of the bank's capital at any point of time. This relaxation replaces the earlier 15% cap (applicable only to funded exposure) under BRPD Circular No. 01/2022, and remains in effect until 30 June 2028."
+  },
+  {
+    "id": 2,
+    "language": "English",
+    "type": "factual",
+    "question": "What conversion factor is currently applicable for non-funded exposure when calculating single borrower exposure?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, a reduced conversion factor of 0.25 (i.e., 25%) is currently applicable to non-funded exposure. This means only 25% of non-funded exposure is included in the aggregate principal amount calculation. This relaxation remains in effect until 30 June 2027."
+  },
+  {
+    "id": 3,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the schedule for phasing in the conversion factor for non-funded exposure after June 2027?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the conversion factor for non-funded exposure will be gradually increased as follows: 0.30 (30%) by 31 December 2027; 0.40 (40%) by 31 December 2028; 0.50 (50%) by 31 December 2029. From 01 January 2030, the original Section 2A(ii)(a) and 2B(ii) of BRPD Circular No. 01/2022 will be fully restored."
+  },
+  {
+    "id": 4,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the Large Loan Portfolio Ceiling for a bank with classified loans below 10% of total loans?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026 (replacing Section 2B(i) of BRPD Circular No. 01/2022), a bank with classified loans less than or equal to 10% of total outstanding loans & advances may have a Large Loan Portfolio Ceiling of up to 50% of its total loans & advances. This ceiling is effective until 31 December 2027."
+  },
+  {
+    "id": 5,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the absolute cap on aggregate large loan exposure regardless of the classified loan ratio?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the aggregate amount of large loan exposure shall not exceed 600% of the bank's capital at any point in time, irrespective of the classified loan percentage."
+  },
+  {
+    "id": 6,
+    "language": "English",
+    "type": "factual",
+    "question": "What are the Large Loan Portfolio Ceilings for different classified loan bands under the new circular?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the ceilings are: ≤10% classified → 50%; >10% to ≤15% → 46%; >15% to ≤20% → 42%; >20% to ≤25% → 38%; >25% to ≤30% → 34%; >30% → 30%. These are expressed as a percentage of the bank's total loans & advances and are effective until 31 December 2027."
+  },
+  {
+    "id": 7,
+    "language": "English",
+    "type": "factual",
+    "question": "Until when does the new Large Loan Portfolio Ceiling table remain effective?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the replacement clause for Section 2B(i) remains effective until 31 December 2027. From 01 January 2028, Section 2B(i) as originally stated in BRPD Circular No. 01/2022 will be reinstated."
+  },
+  {
+    "id": 8,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the purpose of the relaxation given in BRPD-1 Circular Letter No. 18?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the relaxation in single borrower exposure limits and conversion factors has been granted specifically to ease international trade finance for business and industry. The directive was issued under Sections 26(Kha) and 45 of the Bank Company Act, 1991."
+  },
+  {
+    "id": 9,
+    "language": "English",
+    "type": "factual",
+    "question": "What was the earlier single borrower funded exposure limit under BRPD Circular No. 01/2022?",
+    "answer": "Under BRPD Circular No. 01/2022, Section 2A(i)(b), the aggregate principal amount of funded exposure to a single person/counterparty or group could not exceed 15% of the bank's capital at any point of time. This 15% limit has now been superseded by BRPD-1 Circular Letter No. 18, dated 14 May 2026, which raises it to 25% until 30 June 2028."
+  },
+  {
+    "id": 10,
+    "language": "English",
+    "type": "factual",
+    "question": "What was the old conversion factor for non-funded exposure under BRPD Circular No. 01/2022?",
+    "answer": "Under the original BRPD Circular No. 01/2022, Section 2A(ii)(a), a conversion factor of 0.50 was used against non-funded exposure — meaning 100% of funded exposure and 50% of non-funded exposure were considered for the aggregate principal amount. This has been reduced to 0.25 until 30 June 2027, as per BRPD-1 Circular Letter No. 18, dated 14 May 2026."
+  },
+  {
+    "id": 11,
+    "language": "English",
+    "type": "situational",
+    "question": "A BRAC Bank corporate client has BDT 1,000 crore funded exposure and BDT 2,000 crore non-funded exposure (LCs, guarantees). BRAC Bank's total capital is BDT 6,000 crore. Is this exposure within the single borrower limit as of today?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: the current conversion factor for non-funded exposure is 0.25. Calculated exposure = BDT 1,000 crore (funded, 100%) + BDT 2,000 × 25% = BDT 500 crore (non-funded) = BDT 1,500 crore total. The limit is 25% of capital = 25% × 6,000 = BDT 1,500 crore. The client is exactly at the limit — any further funded or non-funded exposure would breach the single borrower limit. Immediate exposure monitoring is required."
+  },
+  {
+    "id": 12,
+    "language": "English",
+    "type": "situational",
+    "question": "A borrower group has BDT 500 crore funded and BDT 1,500 crore non-funded exposure. BRAC Bank's capital is BDT 4,000 crore. What is the headroom for additional exposure?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Aggregate exposure = 500 + (1,500 × 25%) = 500 + 375 = BDT 875 crore. The 25% capital limit = 4,000 × 25% = BDT 1,000 crore. Headroom = 1,000 − 875 = BDT 125 crore. However, from 01 July 2027, the conversion factor rises to 30%, which would increase the calculated exposure to 500 + 450 = 950 crore, leaving only BDT 50 crore headroom. The analyst should flag this for proactive limit management."
+  },
+  {
+    "id": 13,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's classified loan ratio is currently 22% of total loans. What is the maximum Large Loan Portfolio the bank can maintain?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, with a classified loan ratio greater than 20% but less than or equal to 25%, the Large Loan Portfolio Ceiling is 38% of the bank's total loans & advances. Additionally, the aggregate large loan exposure cannot exceed 600% of capital. The credit risk team should ensure both constraints are simultaneously satisfied."
+  },
+  {
+    "id": 14,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank is considering opening a BDT 300 crore LC for a garments exporter group that already has BDT 800 crore funded exposure. Bank capital is BDT 5,000 crore. Can this LC be opened today vs. after January 2028?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Today (conversion factor 0.25): New aggregate = 800 + (300 × 25%) = 800 + 75 = 875 crore. 25% of 5,000 crore capital = 1,250 crore. So today the LC can be opened (875 < 1,250). However, after 01 January 2028, the limit reverts to 15% (funded only) under Section 2A(i)(b) of BRPD 01/2022, and the funded exposure alone of 800 crore = 16% of capital — already exceeding the 15% limit. The analyst must plan for restructuring well before January 2028."
+  },
+  {
+    "id": 15,
+    "language": "English",
+    "type": "situational",
+    "question": "If BRAC Bank's classified loan ratio rises from 18% to 28% next quarter, how will the Large Loan Portfolio Ceiling change?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: At 18% classified loans (>15% ≤20%), the ceiling is 42%. If it rises to 28% (>25% ≤30%), the ceiling drops to 34%. This means BRAC Bank would need to reduce its large loan portfolio by 8 percentage points of total loans & advances, requiring proactive identification and reduction of large loan exposures. The credit risk team should stress-test portfolios for this scenario."
+  },
+  {
+    "id": 16,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the penalty interest rate for overdue loans under the revised circular?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026 (amending BRPD Circular No. 10/2024, clause 3(g)): If any loan or installment is wholly or partially overdue, a maximum penal interest of 0.5% may be charged on the full outstanding balance (for running/demand loans) or on the overdue installment (for term loans) for the period of default. This replaces the earlier maximum penal rate of 1.5% under BRPD Circular No. 10/2024."
+  },
+  {
+    "id": 17,
+    "language": "English",
+    "type": "factual",
+    "question": "What was the previous maximum penal interest rate for overdue loans before the May 2026 revision?",
+    "answer": "As per BRPD Circular No. 10/2024, dated 08 May 2024, the previous maximum penal interest rate was 1.5% on the full outstanding balance (for running/demand loans) or on overdue installments (for term loans) for the period of default. This was reduced to a maximum of 0.5% by BRPD-1 Circular Letter No. 17, dated 13 May 2026."
+  },
+  {
+    "id": 18,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the rationale for reducing the penal interest rate from 1.5% to 0.5%?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026, the reduction in maximum penal interest rate from 1.5% to 0.5% was made considering the prevailing global economic situation, with the aim of boosting investment and enhancing productivity in Bangladesh. The directive was issued under Section 29(2)(cha) of the Bank Company Act, 1991."
+  },
+  {
+    "id": 19,
+    "language": "English",
+    "type": "factual",
+    "question": "Are all other instructions under BRPD Circular No. 10/2024 still applicable?",
+    "answer": "Yes. As per BRPD-1 Circular Letter No. 17, dated 13 May 2026, only clause 3(g) of BRPD Circular No. 10/2024 has been replaced. All other instructions under BRPD Circular No. 10/2024 remain unchanged. Additionally, activities already carried out under the original circular prior to this revision are considered valid."
+  },
+  {
+    "id": 20,
+    "language": "English",
+    "type": "situational",
+    "question": "A BRAC Bank borrower has a term loan with a BDT 10 crore overdue installment and BDT 50 crore total outstanding. What is the maximum penal interest the bank can now charge monthly?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026: For term loans, penal interest is charged on the overdue installment only — i.e., BDT 10 crore at a maximum rate of 0.5% per annum. Monthly penal interest = 10 crore × 0.5% / 12 = BDT 4.17 lakh per month maximum. Previously under BRPD Circular 10/2024 (1.5% rate), this would have been BDT 12.5 lakh/month. The reduction significantly lowers the bank's penal income and must be reflected in loan pricing models."
+  },
+  {
+    "id": 21,
+    "language": "English",
+    "type": "situational",
+    "question": "A running loan borrower has BDT 100 crore outstanding and has been overdue for 3 months. What is the maximum total penal interest BRAC Bank can recover?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026: For running/demand loans, penal interest is charged on the full outstanding balance. Maximum penal interest = BDT 100 crore × 0.5% per annum × 3/12 = BDT 12.5 lakh. Under the old rate of 1.5%, this would have been BDT 37.5 lakh. The bank's recovery projections for overdue portfolios need to be revised accordingly."
+  },
+  {
+    "id": 22,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's loan pricing model includes 1.5% penal interest income as part of yield calculation. How should this be revised?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026, the maximum penal interest is now capped at 0.5% (reduced from 1.5%). BRAC Bank's credit risk and treasury teams must revise the yield models to reflect this 67% reduction in maximum penal income. For overdue portfolios, net interest margin projections, loan loss provisions, and recovery estimates should all be stress-tested using the new 0.5% cap. Any existing loan agreements referencing 1.5% penal clauses may also need contractual review."
+  },
+  {
+    "id": 23,
+    "language": "English",
+    "type": "factual",
+    "question": "What did FEPD-1 Circular Letter No. 07, dated 11 May 2026, change about usance bill payments?",
+    "answer": "FEPD-1 Circular Letter No. 07, dated 11 May 2026, expanded the scope of usance bill pre-maturity payment. It replaced paragraph 38 of FE Circular No. 33/2025 to allow Authorized Dealers (ADs) to purchase accepted usance or deferred bills and make payment in foreign currency or to non-resident Taka accounts — not only against imports but also against local deliveries under back-to-back LCs, before maturity."
+  },
+  {
+    "id": 24,
+    "language": "English",
+    "type": "factual",
+    "question": "What was the earlier provision in FE Circular No. 33 regarding usance bills?",
+    "answer": "Under paragraph 38 of FE Circular No. 33, dated 14 August 2025, Authorized Dealers were permitted to settle accepted usance import bills before maturity. The scope was limited to import bills only. FEPD-1 Circular Letter No. 07, dated 11 May 2026, expanded this to also include local deliveries under back-to-back LCs."
+  },
+  {
+    "id": 25,
+    "language": "English",
+    "type": "factual",
+    "question": "What risk classification applies when an AD purchases a usance bill before maturity?",
+    "answer": "As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, when an AD purchases an accepted usance or deferred bill before maturity, the transaction effectively constitutes an extension of credit facility to the respective party in Bangladesh, since payment from the LC applicant remains pending until maturity. ADs must apply due diligence and normal banking practices based on banker-customer relationships."
+  },
+  {
+    "id": 26,
+    "language": "English",
+    "type": "factual",
+    "question": "Can ADs make payments in Bangladeshi Taka under the new FEPD circular?",
+    "answer": "As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, ADs can make payments in foreign currency or to non-resident Taka accounts where applicable, against imports or local deliveries under back-to-back LCs. Payments are not in domestic resident Taka — they are either in foreign currency or to non-resident Taka accounts."
+  },
+  {
+    "id": 27,
+    "language": "English",
+    "type": "situational",
+    "question": "A garments factory (beneficiary under a back-to-back LC) wants BRAC Bank to purchase its usance bill of USD 500,000 accepted by the buyer's bank, before maturity. Is this permissible?",
+    "answer": "Yes. As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, ADs are permitted to purchase accepted usance or deferred bills against local deliveries under back-to-back LCs before maturity. BRAC Bank (as AD) can purchase this bill and pay the garments factory. However, this transaction constitutes an extension of credit to the garments factory (LC applicant's obligation is pending). BRAC Bank must apply due diligence and ensure the transaction is within the factory's credit limits."
+  },
+  {
+    "id": 28,
+    "language": "English",
+    "type": "situational",
+    "question": "A beneficiary under a back-to-back LC wants payment in USD before the bill matures. The buyer's bank has accepted the bill. Can BRAC Bank pay and book this as a funded exposure?",
+    "answer": "Yes. As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, BRAC Bank can purchase the accepted usance bill and make payment in foreign currency before maturity. Since this is effectively a credit extension to the party in Bangladesh (as LC applicant payment is pending), BRAC Bank should book this as a funded exposure under the relevant borrower's credit limit. It must be captured in the single borrower exposure calculation per BRPD-1 Circular Letter No. 18, dated 14 May 2026."
+  },
+  {
+    "id": 29,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank purchases a usance bill before maturity. The LC applicant later defaults before the bill's maturity date. What is BRAC Bank's legal position?",
+    "answer": "As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, when BRAC Bank purchases a usance bill before maturity, the transaction is treated as an extension of credit to the LC applicant. Since the applicant's payment is pending until the bill's maturity, BRAC Bank holds the credit risk. Upon default by the LC applicant, BRAC Bank bears the loss on the discounted bill. This underscores the importance of due diligence as mandated by the circular, and the credit risk team must ensure such exposures are within approved limits and provisioned appropriately."
+  },
+  {
+    "id": 30,
+    "language": "English",
+    "type": "factual",
+    "question": "What does BRPD-1 Circular No. 12, dated 12 May 2026, require from banks regarding bank statements for visa applications?",
+    "answer": "BRPD-1 Circular No. 12, dated 12 May 2026 (in Bangla), requires all scheduled banks to embed a QR code in bank statements, solvency certificates, and investment certificates issued for visa application purposes. Scanning the QR code must enable digital verification of at minimum: (1) Account Number, (2) Account Name, (3) Report Date Opening Balance, (4) Report Date Closing Balance, and (5) Statement Generation Date."
+  },
+  {
+    "id": 31,
+    "language": "English",
+    "type": "factual",
+    "question": "How long must the QR-verifiable data be retained by banks?",
+    "answer": "As per BRPD-1 Circular No. 12, dated 12 May 2026, the data linked to the QR code must be retained and remain verifiable for a minimum of 6 months."
+  },
+  {
+    "id": 32,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the deadline for banks to implement the QR code system for visa-related documents?",
+    "answer": "As per BRPD-1 Circular No. 12, dated 12 May 2026, banks must complete system preparation and implementation within 90 days from the date of the circular (i.e., by approximately 10 August 2026). Banks must also ensure cybersecurity and data protection regulations are complied with during implementation."
+  },
+  {
+    "id": 33,
+    "language": "English",
+    "type": "factual",
+    "question": "Under which law was BRPD-1 Circular No. 12 on QR-based document verification issued?",
+    "answer": "BRPD-1 Circular No. 12, dated 12 May 2026, was issued under Section 45 of the Bank Company Act, 1991, and takes effect immediately."
+  },
+  {
+    "id": 34,
+    "language": "English",
+    "type": "situational",
+    "question": "A BRAC Bank customer applies for a Schengen visa and needs a bank statement. The embassy rejects the document citing inability to verify authenticity. What is the new compliance requirement?",
+    "answer": "As per BRPD-1 Circular No. 12, dated 12 May 2026, BRAC Bank is required to embed a verifiable QR code in all bank statements, solvency certificates, and investment certificates issued for visa purposes. The QR code must allow instant digital verification of account number, account name, opening balance, closing balance, and statement generation date. Once implemented (deadline: ~10 August 2026), embassies can scan and verify the document in real time, eliminating the authentication bottleneck."
+  },
+  {
+    "id": 35,
+    "language": "English",
+    "type": "situational",
+    "question": "A BRAC Bank branch issues a solvency certificate for a customer's visa application. How should the QR code be structured?",
+    "answer": "As per BRPD-1 Circular No. 12, dated 12 May 2026, the QR code embedded in the solvency certificate must, when scanned, allow verification of at minimum: (1) Account Number, (2) Account Name, (3) Report Date Opening Balance, (4) Report Date Closing Balance, and (5) Statement Generation Date. The underlying data must be retained for at least 6 months and must be digitally verifiable. The implementation must comply with existing cybersecurity and data protection regulations. BRAC Bank's IT and operations teams must coordinate to build or procure a compliant system within 90 days of 12 May 2026."
+  },
+  {
+    "id": 36,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's classified loan ratio is currently 31%. A large conglomerate requests a new large loan. Can the bank sanction it?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: With classified loans greater than 30%, the Large Loan Portfolio Ceiling is 30% of total loans & advances. The bank may still sanction a new large loan provided: (a) total large loan portfolio does not exceed 30% of total loans & advances, (b) the new exposure does not breach the single borrower limit of 25% of capital, and (c) aggregate large loan exposure does not exceed 600% of capital. If any of these ceilings are already breached, the new sanction cannot proceed. The credit risk team must run a full headroom check before proceeding."
+  },
+  {
+    "id": 37,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank is reviewing its large loan portfolio ahead of the January 2028 reversion. What steps should the credit risk team take now?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: From 01 January 2028, the Large Loan Portfolio Ceiling reverts to the original BRPD Circular 01/2022 formulas, and from 01 July 2027 the conversion factor starts rising. The credit risk team should: (1) Identify all borrowers whose exposure breaches the post-2028 limits; (2) Model exposure recalculations using the phased-in conversion factors (0.30 by Dec 2027, 0.40 by Dec 2028); (3) Develop a 12–18 month de-risking roadmap; (4) Engage relationship managers to restructure or reduce non-funded exposures; (5) Update credit appetite statements and internal large loan policies."
+  },
+  {
+    "id": 38,
+    "language": "English",
+    "type": "situational",
+    "question": "Can BRAC Bank now discount an accepted usance bill related to a local back-to-back LC transaction and count it as part of a borrower's funded exposure limit?",
+    "answer": "Yes. As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, when BRAC Bank purchases/discounts an accepted usance or deferred bill under a back-to-back LC (including local deliveries), the transaction constitutes an extension of credit. Therefore, this should be reflected as funded exposure in the borrower's credit limit utilisation and included in the single borrower exposure calculation as per BRPD-1 Circular Letter No. 18, dated 14 May 2026."
+  },
+  {
+    "id": 39,
+    "language": "English",
+    "type": "situational",
+    "question": "How does the reduction in the non-funded conversion factor affect BRAC Bank's internal credit limit monitoring system?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the conversion factor for non-funded exposure has been reduced from 0.50 to 0.25 until 30 June 2027, then increases in steps. BRAC Bank's credit risk monitoring system must: (1) Update the conversion factor to 0.25 immediately; (2) Program automated alerts for the phased factor increases (0.30 by Dec 2027, 0.40 by Dec 2028, 0.50 by Dec 2029); (3) Recalculate existing borrower exposure utilisation percentages; (4) Reassess headroom for new non-funded facilities (LCs, guarantees). The lower conversion factor effectively creates additional headroom for non-funded facilities under the 25% capital limit."
+  },
+  {
+    "id": 40,
+    "language": "English",
+    "type": "situational",
+    "question": "A textile group has BDT 600 crore non-funded exposure (LCs) and BDT 200 crore funded exposure. BRAC Bank's capital is BDT 3,000 crore. Is there headroom for a new BDT 100 crore funded term loan?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Current aggregate = 200 (funded 100%) + 600 × 25% = 200 + 150 = BDT 350 crore. Limit = 25% × 3,000 = BDT 750 crore. After new term loan: 300 + 150 = BDT 450 crore — still within the 750 crore limit. However, from Dec 2027 when CF rises to 0.30: 300 + 600×0.30 = 300 + 180 = 480 crore — still fine. The new term loan can be sanctioned with comfort, but exposure trajectory should be monitored for the 2028 reversion."
+  },
+  {
+    "id": 41,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "একক ঋণগ্রহীতার ঋণসীমা সংক্রান্ত বর্তমান নির্দেশনা কী?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী, একক ব্যক্তি/কাউন্টারপার্টি বা গ্রুপের কাছে ফান্ডেড ও নন-ফান্ডেড উভয় এক্সপোজারের সামগ্রিক মূল পরিমাণ ৩০ জুন ২০২৮ পর্যন্ত যেকোনো সময়ে ব্যাংকের মূলধনের ২৫%-এর বেশি হবে না। এর আগে বিআরপিডি সার্কুলার নং ০১/২০২২-এ শুধুমাত্র ফান্ডেড এক্সপোজারের ক্ষেত্রে ১৫% সীমা নির্ধারিত ছিল।"
+  },
+  {
+    "id": 42,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "নন-ফান্ডেড এক্সপোজারের জন্য বর্তমানে কোন কনভার্সন ফ্যাক্টর প্রযোজ্য?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী, নন-ফান্ডেড এক্সপোজারের জন্য বর্তমানে ০.২৫ (অর্থাৎ ২৫%) কনভার্সন ফ্যাক্টর প্রযোজ্য। এই ছাড় ৩০ জুন ২০২৭ পর্যন্ত বলবৎ থাকবে। এরপর পর্যায়ক্রমে: ৩১ ডিসেম্বর ২০২৭-এর মধ্যে ০.৩০, ৩১ ডিসেম্বর ২০২৮-এর মধ্যে ০.৪০ এবং ৩১ ডিসেম্বর ২০২৯-এর মধ্যে ০.৫০-এ উন্নীত করতে হবে।"
+  },
+  {
+    "id": 43,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "লার্জ লোন পোর্টফোলিও সিলিং কীভাবে নির্ধারিত হয় বর্তমানে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ (বিআরপিডি সার্কুলার ০১/২০২২-এর ধারা ২বি(আই) প্রতিস্থাপন করে) অনুযায়ী, শ্রেণিকৃত ঋণের হার অনুযায়ী সিলিং নির্ধারিত হয়: ১০% বা তার কম → ৫০%; ১০%-এর বেশি থেকে ১৫% পর্যন্ত → ৪৬%; ১৫%-এর বেশি থেকে ২০% পর্যন্ত → ৪২%; ২০%-এর বেশি থেকে ২৫% পর্যন্ত → ৩৮%; ২৫%-এর বেশি থেকে ৩০% পর্যন্ত → ৩৪%; ৩০%-এর বেশি → ৩০%। এছাড়া সামগ্রিক বৃহৎ ঋণ এক্সপোজার ব্যাংকের মূলধনের ৬০০%-এর বেশি হবে না। এই বিধান ৩১ ডিসেম্বর ২০২৭ পর্যন্ত কার্যকর।"
+  },
+  {
+    "id": 44,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "মেয়াদোত্তীর্ণ ঋণের উপর বর্তমানে সর্বোচ্চ কত হারে দণ্ড সুদ আরোপ করা যাবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৭, তারিখ ১৩ মে ২০২৬ অনুযায়ী (বিআরপিডি সার্কুলার নং-১০/২০২৪-এর ৩(গ) ধারা সংশোধন করে), কোনো ঋণ বা ঋণের কিস্তি সম্পূর্ণ বা আংশিকভাবে মেয়াদোত্তীর্ণ হলে — চলমান/তলবি ঋণের ক্ষেত্রে সম্পূর্ণ ঋণস্থিতির উপর এবং মেয়াদি ঋণের ক্ষেত্রে মেয়াদোত্তীর্ণ কিস্তির উপর সর্বোচ্চ ০.৫% দণ্ড সুদ আরোপ করা যাবে। পূর্বে এই হার ছিল সর্বোচ্চ ১.৫%।"
+  },
+  {
+    "id": 45,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "বিআরপিডি সার্কুলার নং-১০/২০২৪-এর কোন ধারাটি পরিবর্তন করা হয়েছে এবং অন্যান্য ধারার ক্ষেত্রে কী প্রযোজ্য?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৭, তারিখ ১৩ মে ২০২৬ অনুযায়ী, শুধুমাত্র বিআরপিডি সার্কুলার নং-১০/২০২৪-এর ৩(গ) ধারাটি (দণ্ড সুদ সংক্রান্ত) প্রতিস্থাপন করা হয়েছে। অন্যান্য সকল নির্দেশনা অপরিবর্তিত থাকবে। এছাড়াও, উক্ত সার্কুলারের আওতায় ইতঃপূর্বে গৃহীত কার্যক্রম বৈধ মর্মে পরিগণিত হবে। এই নির্দেশনা ব্যাংক কোম্পানি আইন, ১৯৯১-এর ২৯(২)(চ) ধারায় প্রদত্ত ক্ষমতাবলে জারি করা হয়েছে।"
+  },
+  {
+    "id": 46,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "ইউজেন্স বিল ক্রয়ের মাধ্যমে পেমেন্ট সংক্রান্ত এফইপিডি-১ সার্কুলার লেটার নং-০৭ কী পরিবর্তন এনেছে?",
+    "answer": "এফইপিডি-১ সার্কুলার লেটার নং-০৭, তারিখ ১১ মে ২০২৬ অনুযায়ী, এফই সার্কুলার নং ৩৩/২০২৫-এর ৩৮ নং অনুচ্ছেদ প্রতিস্থাপন করা হয়েছে। এখন অনুমোদিত ডিলাররা (ADs) শুধু আমদানি বিলের বিপরীতে নয়, ব্যাক-টু-ব্যাক এলসির আওতায় স্থানীয় সরবরাহের বিপরীতেও গৃহীত ইউজেন্স/ডেফার্ড বিল মেয়াদপূর্তির আগে ক্রয় করে বিদেশি মুদ্রায় বা প্রযোজ্য ক্ষেত্রে অনাবাসী টাকা হিসাবে পেমেন্ট করতে পারবে।"
+  },
+  {
+    "id": 47,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "ভিসা আবেদনের জন্য ব্যাংক স্টেটমেন্টে QR কোড সংযুক্ত করার নির্দেশনা কবে থেকে কার্যকর এবং কত দিনের মধ্যে বাস্তবায়ন করতে হবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার নং-১২, তারিখ ১২ মে ২০২৬ অনুযায়ী, এই নির্দেশনা অবিলম্বে কার্যকর। ব্যাংকসমূহকে সার্কুলার জারির তারিখ থেকে ৯০ (নব্বই) দিনের মধ্যে (অর্থাৎ প্রায় ১০ আগস্ট ২০২৬-এর মধ্যে) সিস্টেম প্রস্তুতির প্রয়োজনীয় ব্যবস্থা গ্রহণ করতে হবে এবং সাইবার সিকিউরিটি ও তথ্য সংরক্ষণ সংক্রান্ত বিদ্যমান বিধি-বিধান অনুসরণ নিশ্চিত করতে হবে।"
+  },
+  {
+    "id": 48,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "QR কোড স্ক্যানের মাধ্যমে ন্যূনতম কোন তথ্যগুলো যাচাই করা যাবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার নং-১২, তারিখ ১২ মে ২০২৬ অনুযায়ী, QR কোড স্ক্যানের মাধ্যমে ন্যূনতম নিম্নলিখিত তথ্যসমূহ যাচাই করা যাবে: (১) Account Number, (২) Account Name, (৩) Report Date Opening Balance, (৪) Report Date Closing Balance এবং (৫) Statement Generation Date। এই তথ্যসমূহ ন্যূনতম ৬ মাস সংরক্ষিত থাকতে হবে।"
+  },
+  {
+    "id": 49,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "ব্র্যাক ব্যাংকের একজন কর্পোরেট গ্রাহকের মোট শ্রেণিকৃত ঋণ ব্যাংকের মোট ঋণের ২৩%। ব্যাংক কি নতুন বৃহৎ ঋণ মঞ্জুর করতে পারবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী, শ্রেণিকৃত ঋণ ২০%-এর বেশি কিন্তু ২৫% বা তার কম হলে লার্জ লোন পোর্টফোলিও সিলিং মোট ঋণ ও অগ্রিমের ৩৮%। ব্র্যাক ব্যাংক নতুন বৃহৎ ঋণ মঞ্জুর করতে পারবে, তবে শর্ত হলো: (ক) নতুন ঋণসহ মোট বৃহৎ ঋণ পোর্টফোলিও ৩৮%-এর মধ্যে থাকতে হবে; (খ) একক ঋণগ্রহীতার সীমা (মূলধনের ২৫%) অতিক্রম করা যাবে না; (গ) সামগ্রিক বৃহৎ ঋণ এক্সপোজার মূলধনের ৬০০%-এর বেশি হওয়া যাবে না।"
+  },
+  {
+    "id": 50,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একজন ঋণগ্রহীতার মেয়াদি ঋণের একটি কিস্তি ৬ মাস ধরে মেয়াদোত্তীর্ণ আছে। কিস্তির পরিমাণ ৫ কোটি টাকা এবং মোট ঋণস্থিতি ৩০ কোটি টাকা। নতুন নিয়মে সর্বোচ্চ দণ্ড সুদের পরিমাণ কত?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৭, তারিখ ১৩ মে ২০২৬ অনুযায়ী, মেয়াদি ঋণের ক্ষেত্রে মেয়াদোত্তীর্ণ কিস্তির উপর সর্বোচ্চ ০.৫% দণ্ড সুদ প্রযোজ্য। ৬ মাসের জন্য সর্বোচ্চ দণ্ড সুদ = ৫ কোটি × ০.৫% × ৬/১২ = ১.২৫ লাখ টাকা। পূর্বের নিয়মে (১.৫% হারে) এটি হতো ৩.৭৫ লাখ টাকা। ব্যাংকের আয় উল্লেখযোগ্যভাবে হ্রাস পাবে, তাই মেয়াদোত্তীর্ণ ঋণ পোর্টফোলিওর আয় প্রক্ষেপণ সংশোধন করতে হবে।"
+  },
+  {
+    "id": 51,
+    "language": "English",
+    "type": "situational",
+    "question": "What is the impact of BRPD-1 Circular Letter No. 18 on a bank's RWA and capital adequacy calculation?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the lower conversion factor (0.25 vs earlier 0.50) for non-funded exposure reduces the credit equivalent amount of off-balance sheet items included in Risk Weighted Assets (RWA). This may temporarily improve the capital adequacy ratio (CAR) as the denominator (RWA) decreases for the same non-funded portfolio. However, as the conversion factor phases back up to 0.50 by December 2029, RWA will increase. BRAC Bank's ALCO and risk teams should model this multi-year CAR trajectory for capital planning."
+  },
+  {
+    "id": 52,
+    "language": "English",
+    "type": "factual",
+    "question": "Under which legal provisions were BRPD-1 Circular Letter No. 17 and 18 issued respectively?",
+    "answer": "BRPD-1 Circular Letter No. 17, dated 13 May 2026 (penal interest rate), was issued under Section 29(2)(cha) of the Bank Company Act, 1991. BRPD-1 Circular Letter No. 18, dated 14 May 2026 (single borrower exposure), was issued under Sections 26(Kha) and 45 of the Bank Company Act, 1991."
+  },
+  {
+    "id": 53,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's credit risk team is preparing the quarterly large loan report. The bank's classified loan ratio is 8%. What is the applicable ceiling and how should non-funded exposure be included?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: With classified loans ≤10%, the Large Loan Portfolio Ceiling is 50% of total loans & advances. For determining large loan portfolio size, non-funded exposure is included at 25% (conversion factor 0.25) — same as for the single borrower limit. So for each large borrower: Counted exposure = 100% funded + 25% non-funded. The total of all such exposures must not exceed 50% of the bank's total loans & advances, and the aggregate must not exceed 600% of capital."
+  },
+  {
+    "id": 54,
+    "language": "English",
+    "type": "situational",
+    "question": "Can BRAC Bank charge both contractual overdue interest and the 0.5% penal interest simultaneously?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026 (amending BRPD Circular 10/2024, clause 3(g)), the 0.5% is a penal interest imposed additionally on the overdue amount/outstanding. The circular specifies it as a maximum ceiling on the penal rate. Banks may charge up to this rate as an additional penalty. All other provisions of BRPD Circular 10/2024 remain unchanged. BRAC Bank's legal and credit teams should review existing loan agreements to ensure the contractual penal clause does not exceed this 0.5% cap."
+  },
+  {
+    "id": 55,
+    "language": "English",
+    "type": "situational",
+    "question": "A power sector borrower has BDT 2,000 crore in non-funded exposure (performance guarantees). How was this treated before vs. after BRPD-1 Circular Letter No. 18?",
+    "answer": "Under the original BRPD Circular No. 01/2022, Section 2B(ii), non-funded exposure in the power sector was included at 25% for determining Large Loan Portfolio Ceiling. For the single borrower limit, 50% conversion applied across all sectors. After BRPD-1 Circular Letter No. 18, dated 14 May 2026, a uniform 25% conversion factor applies to all non-funded exposure (including power sector) for BOTH the single borrower limit and the large loan portfolio ceiling. This means the power sector does not have a different treatment now — it's standardized at 25% across all sectors until 30 June 2027."
+  },
+  {
+    "id": 56,
+    "language": "English",
+    "type": "factual",
+    "question": "Does FEPD-1 Circular Letter No. 07 allow payment against all types of LCs or only back-to-back LCs?",
+    "answer": "As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, the permission to purchase accepted usance/deferred bills before maturity applies specifically to back-to-back LCs — covering both imports and local deliveries under such LCs. The circular does not extend this permission to standalone import LCs beyond what was already covered under FE Circular 33/2025 for imports."
+  },
+  {
+    "id": 57,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank has a borrower group with 40% of total exposure in non-funded facilities. How will the phasing out of conversion factor relaxation affect the group's total exposure calculation in December 2028?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Assume the group has BDT 600 crore funded and BDT 400 crore non-funded exposure. Currently (CF=0.25): Aggregate = 600 + 400×0.25 = 700 crore. By Dec 2028 (CF=0.40): Aggregate = 600 + 400×0.40 = 760 crore. If BRAC Bank's capital is BDT 3,000 crore, the 25% limit = 750 crore. By December 2028, the group would exceed the limit by BDT 10 crore. Credit risk must proactively plan a reduction in non-funded exposure or work toward capital enhancement well before December 2028."
+  },
+  {
+    "id": 58,
+    "language": "English",
+    "type": "situational",
+    "question": "A customer submits a fraudulent bank statement at the Schengen embassy. The embassy's verification fails at the QR level. What is BRAC Bank's responsibility?",
+    "answer": "As per BRPD-1 Circular No. 12, dated 12 May 2026, once implemented, BRAC Bank is responsible for ensuring that any bank statement issued for visa purposes contains a verifiable QR code linked to the actual account data (account number, name, balances, statement date) maintained in its core banking system. If a fraudulent document is presented with a QR code that fails verification, the embassy can flag the irregularity. BRAC Bank must ensure its QR verification backend is tamper-proof, and the data remains accessible for 6 months. The bank bears compliance responsibility for the integrity of the issued documents."
+  },
+  {
+    "id": 59,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank is reviewing a new BDT 500 crore LC facility for an RMG group. How should the credit analyst treat this in single borrower exposure computation today vs. December 2028?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Today (CF=0.25): New LC adds 500×25% = BDT 125 crore to aggregate exposure. By December 2028 (CF=0.40): The same LC adds 500×0.40 = BDT 200 crore. By December 2029 (CF=0.50): 500×0.50 = BDT 250 crore. The analyst must run multi-year exposure projections at the time of sanction and include a time-bound covenant or review trigger aligned with these CF step-ups to ensure continuous compliance."
+  },
+  {
+    "id": 60,
+    "language": "English",
+    "type": "situational",
+    "question": "Under the new penal interest regime, should BRAC Bank revise its credit scoring models or risk-based pricing?",
+    "answer": "Yes. As per BRPD-1 Circular Letter No. 17, dated 13 May 2026, the maximum penal interest has been cut from 1.5% to 0.5% — a 67% reduction. For risk-based pricing models, the implicit recovery uplift from penal charges on delinquent accounts must be revised downward. Specifically: (1) Expected Loss (EL) models should reflect lower penal income offsetting credit losses; (2) Loan pricing for riskier borrowers (who are more likely to become overdue) may need higher base rate spreads to compensate; (3) LGD estimates should be reviewed as recovery from penal interest is now lower. This revision applies immediately as the circular takes effect without any grace period."
+  },
+  {
+    "id": 61,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "ব্র্যাক ব্যাংকের মোট ঋণ ১০,০০০ কোটি টাকা এবং শ্রেণিকৃত ঋণ ১,৬০০ কোটি টাকা। ব্যাংকটির লার্জ লোন পোর্টফোলিও সিলিং কত?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী: শ্রেণিকৃত ঋণের হার = ১,৬০০/১০,০০০ = ১৬%। এই হার ১৫%-এর বেশি কিন্তু ২০% বা তার কম — তাই সিলিং হবে মোট ঋণ ও অগ্রিমের ৪২%। সর্বোচ্চ লার্জ লোন পোর্টফোলিও = ১০,০০০ × ৪২% = ৪,২০০ কোটি টাকা। তবে ব্যাংকের মূলধনের ৬০০% সীমাও একইসাথে পালন করতে হবে।"
+  },
+  {
+    "id": 62,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একটি গার্মেন্টস গ্রুপের ব্র্যাক ব্যাংকে ৩০০ কোটি টাকা ফান্ডেড এবং ৮০০ কোটি টাকা নন-ফান্ডেড (LC/গ্যারান্টি) এক্সপোজার রয়েছে। ব্যাংকের মূলধন ৫,০০০ কোটি টাকা। বর্তমান নিয়মে একক ঋণগ্রহীতার সীমা মেনে চলা হচ্ছে কি?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী: বর্তমান সমষ্টিগত এক্সপোজার = ৩০০ (ফান্ডেড ১০০%) + ৮০০ × ২৫% = ৩০০ + ২০০ = ৫০০ কোটি টাকা। সীমা = ৫,০০০ × ২৫% = ১,২৫০ কোটি টাকা। অতএব, বর্তমানে সীমা মেনে চলা হচ্ছে (৫০০ < ১,২৫০)। তবে ডিসেম্বর ২০২৭-এ কনভার্সন ফ্যাক্টর ০.৩০ হলে: ৩০০ + ৮০০×০.৩০ = ৫৪০ কোটি — এখনো সীমার মধ্যে। তবে ২০৩০ সালে ০.৫০ হলে: ৩০০ + ৪০০ = ৭০০ কোটি — এখনো ঠিক আছে। নিরাপদ অবস্থানে আছে।"
+  },
+  {
+    "id": 63,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একজন ঋণগ্রহীতার চলমান ঋণের ৫০ কোটি টাকা ৩ মাস ধরে মেয়াদোত্তীর্ণ। পুরনো ও নতুন নিয়মে দণ্ড সুদের পার্থক্য কত?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৭, তারিখ ১৩ মে ২০২৬ অনুযায়ী: চলমান ঋণের ক্ষেত্রে সম্পূর্ণ ঋণস্থিতির উপর দণ্ড সুদ প্রযোজ্য। নতুন নিয়মে (০.৫%): ৫০ কোটি × ০.৫% × ৩/১২ = ৬.২৫ লাখ টাকা। পুরনো নিয়মে (১.৫%): ৫০ কোটি × ১.৫% × ৩/১২ = ১৮.৭৫ লাখ টাকা। পার্থক্য = ১২.৫ লাখ টাকা কম আয় হবে। ব্যাংকের মেয়াদোত্তীর্ণ পোর্টফোলিওর আয় পরিকল্পনায় এই হ্রাস প্রতিফলিত করতে হবে।"
+  },
+  {
+    "id": 64,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একটি ব্যাক-টু-ব্যাক এলসির সুবিধাভোগী পোশাক কারখানা ম্যাচিউরিটির আগে ডলারে পেমেন্ট চাইছে। ব্র্যাক ব্যাংক কি এটি করতে পারবে?",
+    "answer": "হ্যাঁ। এফইপিডি-১ সার্কুলার লেটার নং-০৭, তারিখ ১১ মে ২০২৬ অনুযায়ী, অনুমোদিত ডিলার হিসেবে ব্র্যাক ব্যাংক ব্যাক-টু-ব্যাক এলসির আওতায় স্থানীয় সরবরাহের বিপরীতে গৃহীত ইউজেন্স বিল মেয়াদপূর্তির আগে ক্রয় করে বিদেশি মুদ্রায় পেমেন্ট করতে পারবে। তবে এই লেনদেন ব্যাংক কর্তৃক সংশ্লিষ্ট পক্ষকে ঋণ সুবিধা প্রদানের সমতুল্য — তাই যথাযথ ডিউ ডিলিজেন্স, ব্যাংকার-গ্রাহক সম্পর্ক বিবেচনা এবং ঋণসীমার মধ্যে থেকে এই পেমেন্ট করতে হবে।"
+  },
+  {
+    "id": 65,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "ব্র্যাক ব্যাংকের একজন গ্রাহক ইউরোপীয় দেশের ভিসার জন্য ব্যাংক স্টেটমেন্ট চাইছেন। QR কোড না থাকলে কি স্টেটমেন্ট দেওয়া যাবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার নং-১২, তারিখ ১২ মে ২০২৬ অনুযায়ী, ব্যাংককে সার্কুলার জারির তারিখ থেকে ৯০ দিনের মধ্যে (প্রায় ১০ আগস্ট ২০২৬) QR কোড সিস্টেম বাস্তবায়ন করতে হবে। বাস্তবায়নের সময়সীমার আগে গ্রাহককে স্টেটমেন্ট দেওয়া যাবে, তবে বাস্তবায়নের পরে ভিসা উদ্দেশ্যে জারিকৃত সকল ব্যাংক স্টেটমেন্ট, সলভেন্সি সার্টিফিকেট ও ইনভেস্টমেন্ট সার্টিফিকেটে অবশ্যই অনলাইন যাচাইযোগ্য QR কোড সংযুক্ত থাকতে হবে।"
+  },
+  {
+    "id": 66,
+    "language": "English",
+    "type": "factual",
+    "question": "Does the single borrower limit of 25% apply separately to funded and non-funded exposure, or on an aggregate basis?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the 25% limit applies on an aggregate basis — meaning the combined total of funded exposure (at 100%) plus non-funded exposure (at 25% conversion factor) must not exceed 25% of the bank's capital. It is not two separate limits of 25% each."
+  },
+  {
+    "id": 67,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the reference date from which the phased increase in conversion factor begins?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the current relaxed conversion factor of 0.25 remains in effect until 30 June 2027. The first step-up to 0.30 must be achieved by 31 December 2027. Subsequent steps follow on 31 December 2028 (0.40) and 31 December 2029 (0.50). From 01 January 2030, the original BRPD Circular 01/2022 provisions are fully reinstated."
+  },
+  {
+    "id": 68,
+    "language": "English",
+    "type": "situational",
+    "question": "A new borrower approaches BRAC Bank seeking a BDT 400 crore term loan and a BDT 1,000 crore LC facility. Bank capital is BDT 6,000 crore. Should the credit analyst approve this today?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Aggregate exposure = 400 (funded) + 1,000×0.25 = 400 + 250 = BDT 650 crore. The limit = 25% × 6,000 = BDT 1,500 crore. So today this is approvable (650 < 1,500). However, the analyst must flag that by December 2029 (CF=0.50): Exposure = 400 + 500 = BDT 900 crore — still within 1,500 crore. Additionally, after June 2028, the 15% funded-only limit under Section 2A(i)(b) may apply — funded alone = 400/6,000 = 6.7%, well within 15%. The facility appears sound across the horizon."
+  },
+  {
+    "id": 69,
+    "language": "English",
+    "type": "situational",
+    "question": "What triggers should BRAC Bank's credit monitoring system set for the conversion factor step-up dates?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, BRAC Bank's credit monitoring system should set automated exposure recalculation triggers on: (1) 01 July 2027 — convert all non-funded exposures to 30% for limit comparison; (2) 01 January 2028 — start applying original Section 2B(i) for large loan ceilings; (3) 01 January 2028 — revert single borrower limit from 25% to 15% (funded only); (4) 01 January 2029 — apply 40% CF; (5) 01 January 2030 — full reversion to BRPD Circular 01/2022. Portfolio-wide alerts should fire 3–6 months before each step-up to allow proactive management."
+  },
+  {
+    "id": 70,
+    "language": "English",
+    "type": "situational",
+    "question": "How does the FEPD circular on usance bill purchases interact with BRPD-1 Circular Letter No. 18 on single borrower limits?",
+    "answer": "There is a direct interaction. Under FEPD-1 Circular Letter No. 07, dated 11 May 2026, when BRAC Bank purchases a usance bill from a back-to-back LC beneficiary, this is classified as a credit extension. This effectively converts a non-funded/contingent exposure into a funded exposure on BRAC Bank's books. Under BRPD-1 Circular Letter No. 18, dated 14 May 2026, funded exposure is counted at 100%. Therefore, bill purchases under the FEPD circular increase the funded exposure component in the single borrower limit calculation — the analyst must ensure the relevant credit limits accommodate these bill purchase facilities as funded credit lines."
+  },
+  {
+    "id": 71,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "বিআরপিডি সার্কুলার নং ০১/২০২২-এর কোন ধারাগুলো বিআরপিডি-১ সার্কুলার লেটার নং-১৮ দ্বারা সংশোধন করা হয়েছে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী, নিম্নলিখিত ধারাগুলো সংশোধিত হয়েছে: (ক) ধারা ২এ(আই)(বি) — একক ঋণগ্রহীতার সীমা ৩০ জুন ২০২৮ পর্যন্ত স্থগিত এবং ২৫% সীমা প্রযোজ্য; (খ) ধারা ২এ(আই)(আই)(এ) ও ধারা ২বি(আই)(আই) — কনভার্সন ফ্যাক্টর পর্যায়ক্রমে পরিবর্তন; (গ) ধারা ২বি(আই) — লার্জ লোন পোর্টফোলিও সিলিং টেবিল ৩১ ডিসেম্বর ২০২৭ পর্যন্ত প্রতিস্থাপিত।"
+  },
+  {
+    "id": 72,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "আন্তর্জাতিক বাণিজ্য অর্থায়ন সহজীকরণের লক্ষ্যে বাংলাদেশ ব্যাংক কী কী পদক্ষেপ গ্রহণ করেছে (মে ২০২৬ সালের সার্কুলার অনুযায়ী)?",
+    "answer": "মে ২০২৬-এ জারিকৃত সার্কুলারের আলোকে: (১) বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ — একক ঋণগ্রহীতার সীমা ২৫%-এ উন্নীত এবং নন-ফান্ডেড এক্সপোজারের কনভার্সন ফ্যাক্টর ০.২৫-এ হ্রাস, যা LC-ভিত্তিক বাণিজ্য অর্থায়নের সুযোগ বাড়িয়েছে; (২) এফইপিডি-১ সার্কুলার লেটার নং-০৭, তারিখ ১১ মে ২০২৬ — ব্যাক-টু-ব্যাক এলসির আওতায় স্থানীয় সরবরাহের বিলও মেয়াদপূর্তির আগে ক্রয়ের সুবিধা, যা রপ্তানিকারকদের নগদ প্রবাহ উন্নত করেছে; (৩) বিআরপিডি-১ সার্কুলার লেটার নং-১৭, তারিখ ১৩ মে ২০২৬ — দণ্ড সুদ ১.৫% থেকে ০.৫%-এ হ্রাস, যা বিনিয়োগ ও উৎপাদনশীলতা বৃদ্ধিতে সহায়ক।"
+  },
+  {
+    "id": 73,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's relationship manager wants to grant a BDT 200 crore clean guarantee to a borrower who already has BDT 900 crore funded exposure. Bank capital is BDT 5,000 crore. Is this permissible?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Current funded exposure = BDT 900 crore (100%) = 900. Limit = 25% × 5,000 = 1,250 crore. The funded exposure alone is 900/5,000 = 18% of capital — within 25%. If BDT 200 crore guarantee is added (non-funded): New aggregate = 900 + 200×0.25 = 900 + 50 = 950 crore (19% of capital). Still within the 1,250 crore limit. The guarantee can be granted. However, the credit analyst must check the trajectory — after January 2028, the funded-only limit of 15% may apply, and 900 crore funded = 18% of capital, which already exceeds 15%. This is a critical upcoming breach that must be flagged."
+  },
+  {
+    "id": 74,
+    "language": "English",
+    "type": "factual",
+    "question": "What is the key difference between the treatment of non-funded exposure for single borrower limit vs. large loan portfolio ceiling under the new circular?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, both the single borrower exposure calculation AND the large loan portfolio ceiling now use the same 25% conversion factor for non-funded exposure. Under the original BRPD Circular 01/2022, the single borrower limit used 50% CF while the large loan ceiling used 50% for non-power sector and 25% for power sector. The new circular creates a uniform 25% CF across all sectors and for both purposes."
+  },
+  {
+    "id": 75,
+    "language": "English",
+    "type": "situational",
+    "question": "A credit risk analyst is stress-testing BRAC Bank's portfolio for a scenario where classified loans jump from 12% to 26% of total loans. What is the impact on large loan portfolio ceiling?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: At 12% classified (>10% ≤15%), ceiling = 46%. At 26% classified (>25% ≤30%), ceiling = 34%. This is a reduction of 12 percentage points. For a bank with BDT 50,000 crore total loans, this means large loan portfolio must fall from BDT 23,000 crore to BDT 17,000 crore — requiring BDT 6,000 crore in large loan reduction. This stress scenario underscores the need for diversification of the large loan portfolio and rapid NPL resolution mechanisms."
+  },
+  {
+    "id": 76,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "ব্র্যাক ব্যাংকের ক্রেডিট রিস্ক টিম ২০২৭-এর শেষ নাগাদ কোন কোন বিষয়ে প্রস্তুতি নেওয়া জরুরি?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী, ২০২৭ সালের শেষ নাগাদ ক্রেডিট রিস্ক টিমকে নিম্নলিখিত প্রস্তুতি নিতে হবে: (১) ৩০ জুন ২০২৭-এর আগে কনভার্সন ফ্যাক্টর ০.২৫ থেকে ০.৩০-এ পরিবর্তনের জন্য সকল বৃহৎ ঋণগ্রহীতার পুনঃগণনা; (২) ৩১ ডিসেম্বর ২০২৭-এ লার্জ লোন পোর্টফোলিও সিলিং টেবিলের মূল বিআরপিডি ০১/২০২২-এ প্রত্যাবর্তনের জন্য পোর্টফোলিও মূল্যায়ন; (৩) ১ জানুয়ারি ২০২৮-এ একক ঋণগ্রহীতার সীমা ২৫% থেকে ১৫% (ফান্ডেড এক্সপোজার মাত্র)-এ প্রত্যাবর্তনের আলোকে ঝুঁকিপূর্ণ অ্যাকাউন্ট চিহ্নিতকরণ।"
+  },
+  {
+    "id": 77,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "এফইপিডি-১ সার্কুলার লেটার নং-০৭ অনুযায়ী, ইউজেন্স বিল ক্রয়ের ক্ষেত্রে অনুমোদিত ডিলারদের কী কী শর্ত পালন করতে হবে?",
+    "answer": "এফইপিডি-১ সার্কুলার লেটার নং-০৭, তারিখ ১১ মে ২০২৬ অনুযায়ী, অনুমোদিত ডিলারদের মেয়াদপূর্তির আগে ইউজেন্স বিল ক্রয়ের ক্ষেত্রে: (১) বিলটি অবশ্যই গৃহীত (accepted) ইউজেন্স বা ডেফার্ড বিল হতে হবে; (২) ব্যাক-টু-ব্যাক এলসির আওতায় আমদানি বা স্থানীয় সরবরাহের বিপরীতে হতে হবে; (৩) ব্যাংকার-গ্রাহক সম্পর্ক এবং স্বাভাবিক ব্যাংকিং পদ্ধতির ভিত্তিতে ডিসকাউন্ট বা ক্রয় করতে হবে; (৪) যথাযথ ডিউ ডিলিজেন্স প্রয়োগ করতে হবে। এলসি আবেদনকারীর পেমেন্ট মেয়াদপূর্তি পর্যন্ত বাকি থাকায় এটি ঋণ সুবিধার সমতুল্য।"
+  },
+  {
+    "id": 78,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "ব্র্যাক ব্যাংকের লার্জ লোন পোর্টফোলিও মোট ঋণের ৪৮%, কিন্তু শ্রেণিকৃত ঋণ মাত্র ৮%। ব্যাংকটি কি এই অবস্থানে আছে যে নতুন বৃহৎ ঋণ দেওয়া যাবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী: শ্রেণিকৃত ঋণ ৮% (≤১০%) — সিলিং ৫০%। বর্তমান লার্জ লোন পোর্টফোলিও ৪৮% < ৫০%, তাই সীমার মধ্যে আছে। ব্যাংক নতুন বৃহৎ ঋণ দিতে পারবে, তবে পোর্টফোলিও আরও ২ শতাংশ পয়েন্টের মধ্যে এসে গেছে। এই মুহূর্তে নতুন বৃহৎ ঋণ দেওয়ার আগে একক ঋণগ্রহীতার সীমা (মূলধনের ২৫%) এবং মূলধনের ৬০০% সামগ্রিক সীমাও যাচাই করতে হবে। শ্রেণিকৃত ঋণ সামান্য বাড়লেই সিলিং কমে যাবে — তাই কঠোর পোর্টফোলিও মনিটরিং জরুরি।"
+  },
+  {
+    "id": 79,
+    "language": "English",
+    "type": "situational",
+    "question": "How should BRAC Bank's credit risk team document the conversion factor change in existing credit approval memos?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, all new credit approval memos for facilities involving non-funded exposure should: (1) State the current CF of 0.25 with a footnote that it increases to 0.30 by 31 December 2027, 0.40 by 31 December 2028, and 0.50 by 31 December 2029; (2) Include multi-year exposure projections at each CF step-up; (3) Add a compliance covenant requiring annual review of the borrower's exposure relative to the phased CF schedule; (4) Flag any borrower where the funded exposure alone exceeds 15% of capital (as that will be the limit from 01 January 2028); (5) Reference BRPD-1 Circular Letter No. 18, dated 14 May 2026 as the regulatory basis."
+  },
+  {
+    "id": 80,
+    "language": "English",
+    "type": "situational",
+    "question": "The CFO of BRAC Bank asks: does the reduction in penal interest rate affect the bank's NII (Net Interest Income) materially?",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026, penal interest has been cut from max 1.5% to max 0.5% — a 67% reduction. The materiality of NII impact depends on the size of the overdue portfolio. If BRAC Bank has, say, BDT 5,000 crore in overdue loans and was charging 1.5% penal, annual penal income = BDT 75 crore. Under 0.5%, it becomes BDT 25 crore — a BDT 50 crore annual NII reduction. The credit risk team should quantify this impact using actual overdue portfolio data, update the FY2026 income projections, and assess whether base lending rates need calibration to offset this income gap."
+  },
+  {
+    "id": 81,
+    "language": "English",
+    "type": "factual",
+    "question": "What is 'non-funded exposure' in the context of BRPD circulars on single borrower limit?",
+    "answer": "In the context of BRPD Circular No. 01/2022 and BRPD-1 Circular Letter No. 18, dated 14 May 2026, non-funded exposure refers to contingent liabilities and off-balance-sheet items such as Letters of Credit (LCs), bank guarantees, performance bonds, shipping guarantees, and similar instruments where the bank has a contingent obligation but has not disbursed funds. These are distinguished from funded exposure (term loans, working capital loans, overdrafts, bills discounted, etc.) where actual funds have been disbursed."
+  },
+  {
+    "id": 82,
+    "language": "English",
+    "type": "factual",
+    "question": "Under FEPD-1 Circular Letter No. 07, can an AD purchase a usance bill from a foreign beneficiary?",
+    "answer": "FEPD-1 Circular Letter No. 07, dated 11 May 2026, specifically facilitates inland transactions — referring to back-to-back LC beneficiaries making local deliveries in Bangladesh who are to be paid. The payment is described as being made to beneficiaries in foreign currency or to non-resident Taka accounts. The credit extension is to 'respective parties in Bangladesh.' The circular does not explicitly address foreign beneficiaries under regular import LCs beyond what was already permitted under FE Circular 33/2025."
+  },
+  {
+    "id": 83,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's credit administration team discovers that an existing large loan was sanctioned based on the 0.50 conversion factor for non-funded exposure. Does it need to be revised?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the reduced conversion factor of 0.25 is effective immediately from the circular date. For existing exposures: The compliance position automatically improves since the calculated aggregate exposure is now lower using the 0.25 CF. No revision of the sanction is required — the existing facility becomes even more compliant. However, for annual reviews and new limit extensions, the phased CF schedule must be applied prospectively. If future exposure was calculated using 0.50 CF and the bank had declined some facilities as a result, those decisions can be revisited."
+  },
+  {
+    "id": 84,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একটি টেক্সটাইল গ্রুপের কাছে ব্র্যাক ব্যাংকের মূলধনের ২০% ফান্ডেড এক্সপোজার এবং ৩০% নন-ফান্ডেড এক্সপোজার রয়েছে। বর্তমান নিয়মে কি এই গ্রুপকে আরও ঋণ দেওয়া সম্ভব?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী: বর্তমান সমষ্টিগত এক্সপোজার = ২০% (ফান্ডেড ১০০%) + ৩০% × ২৫% = ২০% + ৭.৫% = ২৭.৫% মূলধনের। কিন্তু সীমা হলো মূলধনের ২৫%। সুতরাং বর্তমানে এই গ্রুপটি ইতিমধ্যে ২.৫ শতাংশ পয়েন্ট সীমা অতিক্রম করেছে। এই গ্রুপকে আর কোনো নতুন ঋণ বা LC সুবিধা দেওয়া যাবে না — বরং বিদ্যমান এক্সপোজার হ্রাস করার পরিকল্পনা নিতে হবে। ক্রেডিট রিস্ক টিমকে অবিলম্বে সংশ্লিষ্ট রিলেশনশিপ টিমকে অবহিত করতে হবে।"
+  },
+  {
+    "id": 85,
+    "language": "Bangla",
+    "type": "factual",
+    "question": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮ অনুযায়ী, বিদ্যুৎ খাতের নন-ফান্ডেড এক্সপোজার কীভাবে গণনা করতে হবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী, বিদ্যুৎ খাত সহ সকল খাতের নন-ফান্ডেড এক্সপোজারের জন্য একই ০.২৫ কনভার্সন ফ্যাক্টর প্রযোজ্য — একক ঋণগ্রহীতার সীমা এবং লার্জ লোন পোর্টফোলিও সিলিং উভয় ক্ষেত্রেই। পূর্বে বিআরপিডি সার্কুলার ০১/২০২২-এর ২বি(আই)(আই) ধারায় বিদ্যুৎ খাতের নন-ফান্ডেড এক্সপোজারের জন্য লার্জ লোন সিলিংয়ে আলাদাভাবে ২৫% ব্যবহার করা হতো, কিন্তু একক ঋণগ্রহীতার সীমার জন্য ৫০% প্রযোজ্য ছিল। নতুন সার্কুলারে উভয় ক্ষেত্রে ২৫% দিয়ে অভিন্ন করা হয়েছে।"
+  },
+  {
+    "id": 86,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank is onboarding a new cement manufacturer. The client needs BDT 300 crore term loan and BDT 200 crore performance guarantee. Bank capital is BDT 4,000 crore. They also have BDT 150 crore existing CC (overdraft). Calculate the exposure under current rules and Dec 2029 rules.",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Funded = 300 + 150 = BDT 450 crore. Non-funded = BDT 200 crore. Today (CF=0.25): Aggregate = 450 + 200×0.25 = 450 + 50 = BDT 500 crore. 25% of 4,000 = 1,000 crore. Fine today. Dec 2029 (CF=0.50): Aggregate = 450 + 100 = BDT 550 crore. Still within 1,000 crore. Post-June 2028 (15% funded-only limit): Funded = 450/4,000 = 11.25% — within 15%. This client appears safely within limits across all time horizons."
+  },
+  {
+    "id": 87,
+    "language": "English",
+    "type": "situational",
+    "question": "How should BRAC Bank treat a usance bill purchased under FEPD Circular No. 07/2026 in its credit monitoring reports?",
+    "answer": "As per FEPD-1 Circular Letter No. 07, dated 11 May 2026, the purchased usance bill constitutes an extension of credit. In BRAC Bank's credit monitoring reports, this should be: (1) Classified as a funded exposure under the relevant borrower's (LC applicant's) credit limit; (2) Included at 100% in the single borrower aggregate exposure calculation per BRPD-1 Circular Letter No. 18, dated 14 May 2026; (3) Reported under the 'Bills Purchased' or 'Forced Loans' category in the credit portfolio; (4) Subject to the same credit review cycle as other funded facilities; (5) Provisioned in accordance with prevailing Bangladesh Bank provisioning guidelines if the LC applicant becomes classified."
+  },
+  {
+    "id": 88,
+    "language": "English",
+    "type": "situational",
+    "question": "A bank examiner asks BRAC Bank to explain why a large borrower's exposure appears compliant today but will breach limits in 2028. What should the credit risk team respond?",
+    "answer": "The credit risk team should reference BRPD-1 Circular Letter No. 18, dated 14 May 2026, which provides a phased relaxation: (1) Until June 2028, the single borrower limit is 25% of capital (vs. 15% funded-only); (2) The conversion factor for non-funded exposure is 0.25 today, rising to 0.50 by December 2029; (3) Today's compliance is within the relaxed framework; (4) However, as per the circular's schedule, the original BRPD Circular 01/2022 provisions will be reinstated on January 2028 and January 2030 respectively. The team should present its written de-risking plan aligned with the step-up schedule, demonstrating proactive regulatory compliance management."
+  },
+  {
+    "id": 89,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's compliance team asks whether penal interest charged before 13 May 2026 at the 1.5% rate needs to be reversed.",
+    "answer": "As per BRPD-1 Circular Letter No. 17, dated 13 May 2026, the circular takes effect immediately from its date of issue. Additionally, activities carried out under the previous BRPD Circular No. 10/2024 (at 1.5%) prior to this new circular are explicitly considered valid. Therefore, penal interest charged at 1.5% before 13 May 2026 does not need to be reversed. However, from 13 May 2026 onward, the maximum penal rate is 0.5%, and any new accruals beyond this rate would be non-compliant. BRAC Bank should update its core banking system to cap penal interest at 0.5% from this date."
+  },
+  {
+    "id": 90,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "ব্র্যাক ব্যাংকের একটি শাখা ভিসা উদ্দেশ্যে একজন গ্রাহককে QR কোডবিহীন স্টেটমেন্ট দিয়েছে (৯০ দিনের বাস্তবায়ন সময়সীমার পরে)। এটি কি নিয়ম লঙ্ঘন হবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার নং-১২, তারিখ ১২ মে ২০২৬ অনুযায়ী, ব্যাংককে সার্কুলার জারির ৯০ দিনের মধ্যে (প্রায় ১০ আগস্ট ২০২৬) সিস্টেম বাস্তবায়ন করতে হবে। এই সময়সীমার পরে ভিসা উদ্দেশ্যে QR কোডবিহীন স্টেটমেন্ট দেওয়া ব্যাংক কোম্পানি আইন, ১৯৯১-এর ৪৫ ধারায় প্রদত্ত নির্দেশনার সরাসরি লঙ্ঘন হবে। ব্র্যাক ব্যাংকের কমপ্লায়েন্স টিমকে অবশ্যই নিশ্চিত করতে হবে যে ৯০ দিনের মধ্যে সকল শাখা QR কোড সিস্টেম চালু করেছে এবং সংশ্লিষ্ট কর্মীরা প্রশিক্ষিত।"
+  },
+  {
+    "id": 91,
+    "language": "English",
+    "type": "situational",
+    "question": "If BRAC Bank's capital falls by 10% due to losses, how does this affect the single borrower limit and what actions should be taken?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the single borrower aggregate exposure limit is 25% of the bank's capital. If capital falls by 10%, the 25% limit proportionally decreases. For example, if capital drops from BDT 5,000 crore to BDT 4,500 crore, the limit falls from BDT 1,250 crore to BDT 1,125 crore. Any borrower previously at BDT 1,200 crore (just within 1,250 limit) would now breach the new 1,125 crore limit by BDT 75 crore. The credit risk team must: (1) Immediately recalculate all large borrower exposures against the new capital base; (2) Issue breach notices where applicable; (3) Present a remediation plan to Bangladesh Bank; (4) Suspend new disbursements to breaching borrowers until compliant."
+  },
+  {
+    "id": 92,
+    "language": "English",
+    "type": "factual",
+    "question": "Who issued BRPD-1 Circular Letter Nos. 17 and 18, and which department do they belong to?",
+    "answer": "Both BRPD-1 Circular Letter No. 17 (dated 13 May 2026) and BRPD-1 Circular Letter No. 18 (dated 14 May 2026) were signed by Gazi Md. Mahfuzul Islam, Director (BRPD), reachable at Phone 9530252. They were issued by the Banking Regulation & Policy Department-1 (BRPD-1) of Bangladesh Bank, Head Office, Motijheel, Dhaka. FEPD-1 Circular Letter No. 07 (dated 11 May 2026) was issued by Md. Harun-Ar-Rashid, Director (FEPD), Foreign Exchange Policy Department."
+  },
+  {
+    "id": 93,
+    "language": "English",
+    "type": "situational",
+    "question": "BRAC Bank's ALCO is setting annual credit limits. How should it incorporate the BRPD and FEPD circulars of May 2026 into its credit policy?",
+    "answer": "BRAC Bank's ALCO should update its credit policy to incorporate: (1) BRPD-1 Circular Letter No. 18 (14 May 2026): Set internal single borrower limits at no more than 22% of capital (buffer below the 25% regulatory cap); include CF step-up triggers in limit monitoring; set large loan portfolio ceilings per the updated classified loan-based table; cap aggregate large loan at 600% of capital. (2) BRPD-1 Circular Letter No. 17 (13 May 2026): Cap penal interest at 0.5% in all standard loan documentation; revise NII projections. (3) FEPD-1 Circular Letter No. 07 (11 May 2026): Update trade finance policy to reflect usance bill purchase as funded credit; ensure bill purchase facilities are within borrower's credit limits. (4) BRPD-1 Circular No. 12 (12 May 2026): Include QR implementation deadline in IT project plan and compliance calendar."
+  },
+  {
+    "id": 94,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একজন ক্রেডিট রিস্ক বিশ্লেষক একটি পোশাক শিল্প গ্রুপের বার্ষিক ক্রেডিট রিভিউ করছেন। গ্রুপটির ফান্ডেড ঋণ ব্যাংকের মূলধনের ১২% এবং নন-ফান্ডেড (LC) মূলধনের ৩৫%। ২০২৮ সালের পর কী হবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অনুযায়ী: বর্তমান (CF=০.২৫): সমষ্টিগত = ১২% + ৩৫%×২৫% = ১২% + ৮.৭৫% = ২০.৭৫% — ২৫% সীমার মধ্যে। ডিসেম্বর ২০২৯ (CF=০.৫০): ১২% + ৩৫%×০.৫০ = ১২% + ১৭.৫% = ২৯.৫% — ২৫% সীমা লঙ্ঘন হবে। ১ জানুয়ারি ২০২৮ থেকে ফান্ডেড-কেবল সীমা (১৫%) প্রযোজ্য হলে: ফান্ডেড ১২% — এটি ১৫%-এর মধ্যে আছে। কিন্তু CF সম্পূর্ণ ফেরত এলে সমস্যা দেখা দেবে। বিশ্লেষককে অবশ্যই এই ঝুঁকি সম্পর্কে ক্রেডিট মেমোতে স্পষ্টভাবে উল্লেখ করতে হবে এবং ২০২৬-২০২৭ সালের মধ্যেই LC এক্সপোজার হ্রাসের পরিকল্পনা অন্তর্ভুক্ত করতে হবে।"
+  },
+  {
+    "id": 95,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একজন গ্রাহক ব্র্যাক ব্যাংক থেকে ৩ মাসের ব্যাংক স্টেটমেন্ট চাইছেন ইতালির ভিসার জন্য, কিন্তু ব্যাংক এখনো QR কোড সিস্টেম চালু করেনি (৯০ দিনের মধ্যে)। ব্যাংক কী করবে?",
+    "answer": "বিআরপিডি-১ সার্কুলার নং-১২, তারিখ ১২ মে ২০২৬ অনুযায়ী, বাস্তবায়নের জন্য ৯০ দিনের সময় দেওয়া হয়েছে। এই সময়সীমার মধ্যে থাকলে ব্যাংক QR কোডবিহীন স্টেটমেন্ট দিতে পারে, কারণ সিস্টেম এখনো সক্রিয় নয়। তবে ব্যাংকের উচিত: (১) দ্রুত IT টিমকে সিস্টেম প্রস্তুতির নির্দেশ দেওয়া; (২) গ্রাহককে অবহিত করা যে ভবিষ্যতে সকল ভিসা স্টেটমেন্টে QR কোড থাকবে; (৩) ৯০ দিনের মধ্যে বাস্তবায়ন নিশ্চিত করতে কমপ্লায়েন্স ক্যালেন্ডারে এটি অগ্রাধিকারভিত্তিক তালিকায় রাখা।"
+  },
+  {
+    "id": 96,
+    "language": "English",
+    "type": "situational",
+    "question": "A borrower in the jute sector has all exposure as non-funded (export LCs and performance guarantees) totaling 30% of BRAC Bank's capital. Is this within single borrower limits today?",
+    "answer": "As per BRPD-1 Circular Letter No. 18, dated 14 May 2026: Non-funded exposure = 30% of capital. With CF = 0.25: Aggregate counted exposure = 30% × 0.25 = 7.5% of capital. This is well within the 25% single borrower limit. However, this needs annual tracking: By Dec 2029 (CF=0.50): 30% × 0.50 = 15% — still within 25%. Even at full CF restoration, the borrower is safe. However, after June 2028, the limit reverts to 15% of capital for funded exposure only — and this borrower has zero funded exposure, so the funded-only limit is not a concern. The exposure is safe across all time horizons."
+  },
+  {
+    "id": 97,
+    "language": "English",
+    "type": "situational",
+    "question": "Can BRAC Bank use the new 25% conversion factor retroactively to release previously blocked credit headroom for existing borrowers?",
+    "answer": "Yes. As per BRPD-1 Circular Letter No. 18, dated 14 May 2026, the 0.25 conversion factor takes effect immediately. Since existing non-funded exposures are now counted at 25% instead of 50%, the aggregate calculated exposure for existing borrowers automatically decreases. This effectively releases headroom that was previously blocked. BRAC Bank's credit administration team should: (1) Immediately recalculate all large borrowers' aggregate exposure; (2) Identify accounts where new headroom exists; (3) Communicate this to relationship managers; (4) Process any pending credit proposals that were previously declined due to limit constraints but would now be compliant."
+  },
+  {
+    "id": 98,
+    "language": "Bangla",
+    "type": "situational",
+    "question": "একজন ক্রেডিট বিশ্লেষক দেখলেন যে একটি গ্রুপের পুরনো ক্রেডিট অ্যাপ্রুভাল মেমোতে ০.৫০ কনভার্সন ফ্যাক্টর ব্যবহার করে এক্সপোজার গণনা করা হয়েছিল এবং সেই গণনায় সীমা অতিক্রান্ত হচ্ছিল। এখন ০.২৫ ফ্যাক্টরে গণনা করলে সীমার মধ্যে আসে। তিনি কি নতুন ঋণ প্রস্তাব উপস্থাপন করতে পারবেন?",
+    "answer": "হ্যাঁ। বিআরপিডি-১ সার্কুলার লেটার নং-১৮, তারিখ ১৪ মে ২০২৬ অবিলম্বে কার্যকর হয়েছে এবং কনভার্সন ফ্যাক্টর বর্তমানে ০.২৫। সুতরাং বিশ্লেষক নতুন গণনায় (০.২৫ CF ব্যবহার করে) যদি দেখেন যে সীমার মধ্যে আছে, তাহলে নতুন ক্রেডিট প্রস্তাব উপস্থাপন করা সম্পূর্ণ বৈধ। তবে প্রস্তাবে অবশ্যই উল্লেখ করতে হবে: (১) নতুন সার্কুলার নং ও তারিখ; (২) ভবিষ্যৎ পর্যায়ক্রমিক CF বৃদ্ধি অনুযায়ী বহুবার্ষিক এক্সপোজার প্রক্ষেপণ; (৩) সম্ভাব্য ঝুঁকি ও প্রতিকারমূলক পদক্ষেপের পরিকল্পনা।"
+  },
+  {
+    "id": 99,
+    "language": "English",
+    "type": "situational",
+    "question": "How does the QR code mandate under BRPD Circular No. 12/2026 affect BRAC Bank's operational risk framework?",
+    "answer": "As per BRPD-1 Circular No. 12, dated 12 May 2026, BRAC Bank must implement a QR-based digital verification system within 90 days. From an operational risk perspective: (1) System Risk — the QR code backend must be integrated with core banking; failure or downtime creates service disruption risk; (2) Data Integrity Risk — if QR data is manipulated, the bank bears regulatory and reputational risk; (3) Cybersecurity Risk — the circular explicitly requires compliance with existing cybersecurity and data retention regulations; (4) Fraud Risk — the QR system must be tamper-proof to prevent fraudulent statements; (5) Operational Deadline Risk — failure to implement within 90 days constitutes regulatory non-compliance under Section 45 of the Bank Company Act, 1991. The operational risk framework must include this as a time-bound compliance project."
+  },
+  {
+    "id": 100,
+    "language": "English",
+    "type": "situational",
+    "question": "Summarise all four May 2026 Bangladesh Bank circulars from a BRAC Bank credit risk analyst's perspective and the key action items.",
+    "answer": "Summary of May 2026 Bangladesh Bank Circulars for BRAC Bank Credit Risk: (1) BRPD-1 Circular Letter No. 18 (14 May 2026) — Single Borrower Limit: Raises single borrower limit from 15% to 25% of capital (until Jun 2028); reduces non-funded CF from 0.50 to 0.25 (until Jun 2027) with phased restoration to 0.50 by Dec 2029; restructures large loan portfolio ceiling table (effective until Dec 2027). Action: Recalculate all large borrower exposures; update credit systems; build phased CF alerts; plan pre-2028 de-risking. (2) BRPD-1 Circular Letter No. 17 (13 May 2026) — Penal Interest: Reduces maximum penal interest from 1.5% to 0.5%. Action: Update loan documentation; revise NII projections; re-price high-risk loans. (3) FEPD-1 Circular Letter No. 07 (11 May 2026) — Usance Bill Purchase: Expands usance bill purchase permission to include local delivery back-to-back LCs. Action: Book bill purchases as funded exposure; ensure within credit limits; apply due diligence. (4) BRPD-1 Circular No. 12 (12 May 2026) — QR Code for Visa Documents: Mandates QR-verifiable bank statements for visa purposes within 90 days. Action: IT implementation by ~10 Aug 2026; data retention for 6 months; cybersecurity compliance."
+  }
+]
